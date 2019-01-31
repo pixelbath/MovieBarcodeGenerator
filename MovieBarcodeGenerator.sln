@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26430.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieBarcodeGenerator", "MovieBarcodeGenerator\MovieBarcodeGenerator.csproj", "{97B87120-43C1-4D85-8D95-FCF56B5FA0F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTests", "UnitTestProject1\UnitTests.csproj", "{EA169873-EADE-4ED2-B87A-80E622231D0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97B87120-43C1-4D85-8D95-FCF56B5FA0F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97B87120-43C1-4D85-8D95-FCF56B5FA0F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97B87120-43C1-4D85-8D95-FCF56B5FA0F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97B87120-43C1-4D85-8D95-FCF56B5FA0F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA169873-EADE-4ED2-B87A-80E622231D0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA169873-EADE-4ED2-B87A-80E622231D0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA169873-EADE-4ED2-B87A-80E622231D0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA169873-EADE-4ED2-B87A-80E622231D0C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
