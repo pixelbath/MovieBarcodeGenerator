@@ -2,6 +2,9 @@
 
 Does pretty much what it says. Generates color barcodes of video files. Inspired by [MOVIEBARCODE Tumblr](http://moviebarcode.tumblr.com/).
 
+## Requirements
+Requires .Net Framework 4.5 and ffmpeg Windows binaries.
+
 ## Configuration
 Change the `folderFFMpeg` key in the MovieBarcodeGenerator.exe.config file to your ffmpeg binary installation's `bin` folder.
 
