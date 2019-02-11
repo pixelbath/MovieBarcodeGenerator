@@ -17,6 +17,7 @@ namespace MovieBarcodeGenerator {
                 log.FatalFormat("FFmpeg was not found at '{0}'.", ffmpegPath);
                 throw new Exception("Path to ffmpeg not specified. Set ffmpeg path (excluding exe) before attempting to use SharpFF.");
             }
+            log.DebugFormat("Calling ffmpeg at {0} with parameters {1}", ffmpegPath, parameters);
             Process p = new Process();
             p.StartInfo.FileName = Path.Combine(ffmpegPath, "ffmpeg");
             p.StartInfo.Arguments = parameters;
@@ -28,13 +29,16 @@ namespace MovieBarcodeGenerator {
         }
 
         public static decimal GetDuration(string videoPath) {
+            string parameters = String.Format("-hide_banner -i \"{0}\"", videoPath);
+
             if (String.IsNullOrEmpty(ffmpegPath) || !File.Exists(Path.Combine(ffmpegPath, "ffmpeg.exe"))) {
                 log.FatalFormat("FFmpeg was not found at '{0}'.", ffmpegPath);
                 throw new Exception("Path to ffmpeg not specified. Set ffmpeg path (excluding exe) before attempting to use SharpFF.");
             }
+            log.DebugFormat("Calling ffmpeg at {0} with parameters {1}", ffmpegPath, parameters);
             Process p = new Process();
             p.StartInfo.FileName = Path.Combine(ffmpegPath, "ffmpeg");
-            p.StartInfo.Arguments = String.Format("-hide_banner -i \"{0}\"", videoPath);
+            p.StartInfo.Arguments = parameters;
             p.StartInfo.RedirectStandardError = true;
             p.StartInfo.UseShellExecute = false;
             p.Start();
