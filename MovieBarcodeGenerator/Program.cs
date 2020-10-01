@@ -35,8 +35,10 @@ namespace MovieBarcodeGenerator {
                 return;
             }
 
-            BarcodeGenerator.imagickPath = System.Configuration.ConfigurationManager.AppSettings["folderImagick"];
             BarcodeGenerator.ffmpegPath = System.Configuration.ConfigurationManager.AppSettings["folderFFMpeg"];
+
+            if (!File.Exists(Path.Combine()))
+
             BarcodeGenerator.Generate(inputFile, outputFile, outputHeight, barWidth, iterations);
             log.Info("Complete.");
         }
@@ -49,6 +51,8 @@ namespace MovieBarcodeGenerator {
             Console.WriteLine(" -h, --height HEIGHT\tthe output image height, in pixels (default: 100)");
             Console.WriteLine(" -s, --slices WIDTH\tnumber of slices used to generate image (default: 1000)");
             Console.WriteLine(" -bw, --barwidth WIDTH\tindividual slice width, in pixels (default: 1)");
+            Console.WriteLine();
+            Console.WriteLine($" ffmpeg path: {BarcodeGenerator.ffmpegPath}");
             Console.WriteLine();
         }
     }

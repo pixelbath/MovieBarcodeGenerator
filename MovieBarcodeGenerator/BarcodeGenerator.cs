@@ -10,7 +10,6 @@ using System.Threading.Tasks;
 
 namespace MovieBarcodeGenerator {
     public class BarcodeGenerator {
-        public static string imagickPath;
         private static log4net.ILog log = log4net.LogManager.GetLogger("Generator");
 
         public static string ffmpegPath {
@@ -32,9 +31,6 @@ namespace MovieBarcodeGenerator {
                 log.InfoFormat("Output file '{0}' exists. Deleting file.", outputFile);
                 File.Delete(outputFile);
             }
-
-            // set the path because .Net uses the "convert" utility on Windows by default
-            System.Environment.SetEnvironmentVariable("Path", imagickPath);
 
             decimal videoLength = SharpFF.GetDuration(inputFile);
 
